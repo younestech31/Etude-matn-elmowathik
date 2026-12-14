@@ -1,0 +1,45 @@
+{
+ "model_738": {
+  "bracket_total": 4,
+  "bracket_unique_n": 4,
+  "bracket_top": [
+   [
+    "[اسم المتغير]",
+    1
+   ],
+   [
+    "[مبلغ البيع]",
+    1
+   ],
+   [
+    "[رقم القطعة]",
+    1
+   ],
+   [
+    "[ ]",
+    1
+   ]
+  ],
+  "dollar": 0,
+  "mustache": 0,
+  "editors": 16,
+  "codemirror": true,
+  "cm_brackets": 0,
+  "titles_n": 47,
+  "title_samples_len": [
+   20,
+   21,
+   21,
+   20,
+   22,
+   4,
+   12,
+   25,
+   24,
+   25,
+   33,
+   39
+  ],
+  "body_len": 9350
+ }
+}

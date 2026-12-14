@@ -1,0 +1,29 @@
+{
+ "types_total": 266,
+ "types_with_models": 70,
+ "models_total": 240,
+ "max_models_one_type": 21,
+ "hist": {
+  "0": 196,
+  "4": 5,
+  "5": 14,
+  "1": 26,
+  "2": 16,
+  "3": 9
+ },
+ "type18_model_rows": [
+  "النماذج الخاصة بـ: بيع عقار إضافة نموذج جديد",
+  "إضافة نموذج جديد",
+  "× إضافة نموذج جديد"
+ ],
+ "editor_shape": {
+  "len": 0,
+  "brackets": 0,
+  "brackets_unique": [],
+  "mustache": 0,
+  "dollar": 0,
+  "dollar_unique": [],
+  "has_editor": false,
+  "has_ta": true
+ }
+}

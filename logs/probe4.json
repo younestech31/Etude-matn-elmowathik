@@ -1,0 +1,2255 @@
+{
+ "clause_rows_sample": [
+  {
+   "href": "/elkatib?type_act=239&page=clause",
+   "onclick": "",
+   "cells": [
+    "فسخ ايجار",
+    "10 الإيجار",
+    "0"
+   ]
+  },
+  {
+   "href": "/elkatib?type_act=294&page=clause",
+   "onclick": "",
+   "cells": [
+    "candam",
+    "",
+    "0"
+   ]
+  },
+  {
+   "href": "/elkatib?type_act=149&page=clause",
+   "onclick": "",
+   "cells": [
+    "إتفاق",
+    "29 التصريح المجرد",
+    "4"
+   ]
+  },
+  {
+   "href": "/elkatib?type_act=33&page=clause",
+   "onclick": "",
+   "cells": [
+    "إتمام بيع",
+    "76 البيع",
+    "6"
+   ]
+  }
+ ],
+ "clause_rows_with_href": 266,
+ "clause_rows_with_onclick": 0,
+ "lafiche_fields": [
+  {
+   "name": "q",
+   "id": "",
+   "type": "search",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "الفهرس",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "depotacte_id",
+   "id": "",
+   "type": "hidden",
+   "label": "الفهرس",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "n_anne",
+   "id": "n_anne",
+   "type": "text",
+   "label": "الفهرس",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "act_date",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "count",
+   "id": "",
+   "type": "hidden",
+   "label": "التاريخ الإضافي",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "act_date_extrat[]",
+   "id": "field2",
+   "type": "date",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "type_act",
+   "id": "type_act",
+   "type": "select-one",
+   "label": "نوع العقد",
+   "in_modal": "",
+   "options": [
+    "فسخ ايجار",
+    "candam",
+    "شطب رهن",
+    "شركة أسهم",
+    "شركة محاصة",
+    "شهادة انتقال الملكية",
+    "شهادة إيواء",
+    "شهادة عمل",
+    "شهادة توثيقية [لقاعدة تجارية]",
+    "شهادة توثيقية لعقار",
+    "شفعة",
+    "دمج شركات"
+   ]
+  },
+  {
+   "name": "c_1",
+   "id": "c_1",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "c_2",
+   "id": "c_2",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "act_value",
+   "id": "act_value",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "vn_mois",
+   "id": "vn_mois",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "v_mois",
+   "id": "v_mois",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "act_value_2",
+   "id": "act_value_2",
+   "type": "text",
+   "label": "القيمة 2",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "page",
+   "id": "page",
+   "type": "text",
+   "label": "عدد الصفحات",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "copy",
+   "id": "copy",
+   "type": "text",
+   "label": "عدد النسخ",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "wilaya",
+   "id": "wilaya",
+   "type": "select-one",
+   "label": "جهة الشهر",
+   "in_modal": "",
+   "options": [
+    "- اختر الولاية -",
+    "1 - أدرار",
+    "2 - الشلف",
+    "3 - الاغواط",
+    "4 - ام البواقي",
+    "5 - باتنة",
+    "6 - بجاية",
+    "7 - بسكرة",
+    "8 - بشار",
+    "9 - البليدة",
+    "10 - البويرة",
+    "11 - تمنراست"
+   ]
+  },
+  {
+   "name": "mohafada",
+   "id": "mohafada",
+   "type": "select-one",
+   "label": "جهة الشهر",
+   "in_modal": "",
+   "options": []
+  },
+  {
+   "name": "wadi3a_prps",
+   "id": "depot_wadi3a_percentage",
+   "type": "select-one",
+   "label": "قيمة الوديعة",
+   "in_modal": "",
+   "options": [
+    "الخمس",
+    "النصف",
+    "الكل",
+    "لم تودع بعد"
+   ]
+  },
+  {
+   "name": "wadi3a_value",
+   "id": "fv_total_wadi3a",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hypoth",
+   "id": "",
+   "type": "checkbox",
+   "label": "هل يتطلب هذا العقد جدول قيد رهن ؟",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "cadastre",
+   "id": "",
+   "type": "checkbox",
+   "label": "هل العقار ممسوح ؟ (التحقق بوثيقة CC6 أو CC12)",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "boal_fee",
+   "id": "",
+   "type": "checkbox",
+   "label": "هل يتكفل الموثق بإجراءات ومصاريف BOAL؟ (+8000دج)",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_autre_frais",
+   "id": "autre_frais",
+   "type": "text",
+   "label": "الخدمات غير المذكورة في التعريفة الرسمية المادة رقم 78",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_unite_travail",
+   "id": "unite_travail",
+   "type": "text",
+   "label": "أجر مدة العمل المادة رقم 75",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_consultation",
+   "id": "consultation",
+   "type": "text",
+   "label": "الاستشارات القانونية المادة رقم 79",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_frais_dossier",
+   "id": "frais_dossier",
+   "type": "text",
+   "label": "الاطلاع على المستندات المادة رقم 22",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_auto",
+   "id": "",
+   "type": "checkbox",
+   "label": "تفعيل / تعطيل عملية الحساب التلقائي",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_asl",
+   "id": "asl",
+   "type": "text",
+   "label": "الاصل -",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_noska",
+   "id": "noska",
+   "type": "text",
+   "label": "النسخة -",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_taba3",
+   "id": "taba3",
+   "type": "text",
+   "label": "حقوق الطابع -",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_tasjil",
+   "id": "tasjil",
+   "type": "text",
+   "label": "حقوق التسجيل",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_chahr",
+   "id": "chahr",
+   "type": "text",
+   "label": "حقوق الشهر",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_at3abf",
+   "id": "at3abf",
+   "type": "text",
+   "label": "أتعاب الموثق",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_tva",
+   "id": "tva",
+   "type": "text",
+   "label": "الرسم على القيمة المضافة TVA (19%)",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "cost_parity",
+   "id": "",
+   "type": "checkbox",
+   "label": "الفهرس",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_boal",
+   "id": "boal",
+   "type": "text",
+   "label": "النشرة الرسمية للاعلانات القانونية BOAL",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_pub_journal",
+   "id": "pub_journal",
+   "type": "text",
+   "label": "الإعلانات أو النشر المادة رقم 05",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_pub_general",
+   "id": "pub_general",
+   "type": "text",
+   "label": "الإشهار المادة رقم 51",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_frais_office",
+   "id": "frais_office",
+   "type": "text",
+   "label": "مصاريف المكتب",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "hisab_total",
+   "id": "total",
+   "type": "text",
+   "label": "المجموع",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "cheque_date",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "cheque_n",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "cheque_vaule",
+   "id": "cheque_vaule",
+   "type": "number",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "type_de_paument",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "ordre",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "cheque_date",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "cheque_n",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "cheque_vaule",
+   "id": "cheque_chahr_vaule",
+   "type": "number",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "ordre",
+   "id": "ordre",
+   "type": "text",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "type_de_paument",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "modali_file",
+   "id": "modali_file",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "print_information",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "modal_act_value",
+   "type": "text",
+   "label": "المبلغ المصرح به",
+   "in_modal": "print_information",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "modal_total_hisab",
+   "type": "text",
+   "label": "المجموع",
+   "in_modal": "print_information",
+   "options": null
+  },
+  {
+   "name": "all_json_hisab",
+   "id": "quick_wasl",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "wasl_information",
+   "options": null
+  },
+  {
+   "name": "fv_total_wadi3a",
+   "id": "",
+   "type": "text",
+   "label": "قيمة الوديعة",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_client_name",
+   "id": "fv_client_name",
+   "type": "text",
+   "label": "إسم مُودع",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_motif",
+   "id": "",
+   "type": "text",
+   "label": "السبب",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_method",
+   "id": "",
+   "type": "radio",
+   "label": "طريقة الدفع",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_method",
+   "id": "",
+   "type": "radio",
+   "label": "طريقة الدفع",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "delet_file_id",
+   "id": "modal_delet_file_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "Modal_delete_file",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "Modal_delete_file",
+   "options": null
+  },
+  {
+   "name": "frompage",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "Modal_delete_file",
+   "options": null
+  },
+  {
+   "name": "ClientChaqueFile",
+   "id": "ticket-attachment",
+   "type": "file",
+   "label": "الملف",
+   "in_modal": "ModalClientChaque",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ModalClientChaque",
+   "options": null
+  },
+  {
+   "name": "chaque_id",
+   "id": "ModalClientChaque_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ModalClientChaque",
+   "options": null
+  },
+  {
+   "name": "wasaya_prenom",
+   "id": "modalwasaya_prenom",
+   "type": "text",
+   "label": "الاسم",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_nom",
+   "id": "modalwasaya_nom",
+   "type": "text",
+   "label": "اللقب",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_pere",
+   "id": "wasaya_pere",
+   "type": "text",
+   "label": "اسم الاب",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_datenaissnce",
+   "id": "wasaya_datenaissnce",
+   "type": "text",
+   "label": "تاريخ الميلاد",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_contenu",
+   "id": "wasaya_contenu",
+   "type": "textarea",
+   "label": "ملخص الوصية",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "notaire_nom",
+   "id": "notaire_nom",
+   "type": "text",
+   "label": "إسم المُوثق",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "act_date",
+   "id": "act_date",
+   "type": "text",
+   "label": "التاريخ",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "act_index",
+   "id": "act_index",
+   "type": "text",
+   "label": "فهرس العقد",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "notaire_tel",
+   "id": "notaire_tel",
+   "type": "text",
+   "label": "معلومات الاتصال",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "act_ref",
+   "id": "act_ref",
+   "type": "textarea",
+   "label": "مراجع التسجيل",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "asl_milkiya",
+   "id": "asl_milkiya",
+   "type": "textarea",
+   "label": "أصل الملكية",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "date_iktissab",
+   "id": "date_iktissab",
+   "type": "text",
+   "label": "بيانات الإكتساب والتسجيل",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "prix_iktissab",
+   "id": "prix_iktissab",
+   "type": "text",
+   "label": "بيانات الإكتساب والتسجيل",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "date_tasjil_origine",
+   "id": "date_tasjil_origine",
+   "type": "text",
+   "label": "بيانات الإكتساب والتسجيل",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "objet_transaction",
+   "id": "objet_transaction",
+   "type": "textarea",
+   "label": "موضوع المعاملة",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "adresse_exacte",
+   "id": "adresse_exacte",
+   "type": "textarea",
+   "label": "عنوان الملك المباع بالضبط",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "identite_vendeur",
+   "id": "identite_vendeur",
+   "type": "textarea",
+   "label": "هوية وصفة البائع وعنوانه",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "identite_acheteur",
+   "id": "identite_acheteur",
+   "type": "textarea",
+   "label": "هوية المشتري وعنوانه",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "prix_vente",
+   "id": "prix_vente",
+   "type": "text",
+   "label": "ثمن البيع والخمس (1/5)",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "khoms_value",
+   "id": "khoms_value",
+   "type": "text",
+   "label": "",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par1",
+   "id": "fiscal_par1",
+   "type": "textarea",
+   "label": "تعيين المبيع",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par2",
+   "id": "fiscal_par2",
+   "type": "textarea",
+   "label": "أصل الملكية وثمن الشراء",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par3",
+   "id": "fiscal_par3",
+   "type": "textarea",
+   "label": "بيانات البائع",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par4",
+   "id": "fiscal_par4",
+   "type": "textarea",
+   "label": "بيانات المشتري",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par5",
+   "id": "fiscal_par5",
+   "type": "textarea",
+   "label": "تكملة خلف الصفحة",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "modal_situation_fiscale_id",
+   "id": "modal_situation_fiscale_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "depot_datetime",
+   "id": "depot_date_time",
+   "type": "text",
+   "label": "تاريخ ووقت الإيداع",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_priority",
+   "id": "ticket-priority",
+   "type": "select-one",
+   "label": "أولوية الملف",
+   "in_modal": "modal_new_depot",
+   "options": [
+    "منخفضة",
+    "متوسطة",
+    "عالية",
+    "عاجل",
+    "طارئ",
+    "حرج"
+   ]
+  },
+  {
+   "name": "depot_c1",
+   "id": "depot_c1",
+   "type": "text",
+   "label": "الطرف الأول",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_c2",
+   "id": "depot_c2",
+   "type": "text",
+   "label": "الطرف الثاني",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_value",
+   "id": "depot_value",
+   "type": "text",
+   "label": "القيمة المصرحة",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_note",
+   "id": "",
+   "type": "textarea",
+   "label": "ملاحظة",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_files[]",
+   "id": "multiselect99-all",
+   "type": "select-multiple",
+   "label": "الوثائق المودعة",
+   "in_modal": "modal_new_depot",
+   "options": []
+  },
+  {
+   "name": "depot_upload[]",
+   "id": "filesToUpload",
+   "type": "file",
+   "label": "تحديد الوثائق الممسوحة",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_date_signateur",
+   "id": "",
+   "type": "text",
+   "label": "تاريخ ووقت الامضاء المتوقع",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_type_act_id",
+   "id": "depot_type_act_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "act_modele_name",
+   "id": "act_modele_name",
+   "type": "text",
+   "label": "إسم النموذج",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "act_modele_file",
+   "id": "filesToUpload2",
+   "type": "file",
+   "label": "ملف word (اختياري)",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "act_modele_type",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "from",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "note-content",
+   "id": "textarea_model_update_act_clause",
+   "type": "textarea",
+   "label": "",
+   "in_modal": "update_act_clause",
+   "options": null
+  },
+  {
+   "name": "clause_id",
+   "id": "textarea_model_update_act_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "update_act_clause",
+   "options": null
+  },
+  {
+   "name": "c_1",
+   "id": "",
+   "type": "text",
+   "label": "الطرف الأول",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "c_1_adresse",
+   "id": "",
+   "type": "text",
+   "label": "عنوان سكن الطرف الأول",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "c_2",
+   "id": "",
+   "type": "text",
+   "label": "الطرف الثاني",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "c_2_adresse",
+   "id": "",
+   "type": "text",
+   "label": "عنوان سكن الطرف الثاني",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "acte_id",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "n_anne",
+   "id": "newWaslForm_nAnne",
+   "type": "text",
+   "label": "فهرس رقم",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "act_id",
+   "id": "newWaslForm_actId",
+   "type": "hidden",
+   "label": "فهرس رقم",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_date",
+   "id": "newWaslForm_paymentDate",
+   "type": "text",
+   "label": "تاريخ الدفع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "receipt_no",
+   "id": "",
+   "type": "text",
+   "label": "رقم الوصل",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "c",
+   "id": "",
+   "type": "text",
+   "label": "دافع حقوق العقد",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "adresse",
+   "id": "",
+   "type": "text",
+   "label": "العنوان",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "total",
+   "id": "",
+   "type": "number",
+   "label": "المجموع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "elasle",
+   "id": "",
+   "type": "number",
+   "label": "الأصل",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "noska",
+   "id": "",
+   "type": "number",
+   "label": "النسخ",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "at3ab",
+   "id": "",
+   "type": "number",
+   "label": "الأتعاب",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "tva",
+   "id": "",
+   "type": "number",
+   "label": "TVA",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "taba3",
+   "id": "",
+   "type": "number",
+   "label": "الطابع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "tasjil",
+   "id": "",
+   "type": "number",
+   "label": "التسجيل",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "chahr",
+   "id": "",
+   "type": "number",
+   "label": "الشهر",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "autre",
+   "id": "",
+   "type": "number",
+   "label": "خدمات أخرى",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "boal",
+   "id": "",
+   "type": "number",
+   "label": "النشر بـ ن .ر .إ. ق",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "consultation",
+   "id": "",
+   "type": "number",
+   "label": "الاستشارات القانونية",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "frais_dossier",
+   "id": "",
+   "type": "number",
+   "label": "الاطلاع على الملف",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "pub_general",
+   "id": "",
+   "type": "number",
+   "label": "الاعلانات النشر الإشهار",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "pub_journal",
+   "id": "",
+   "type": "number",
+   "label": "النشر بجريدة ملحية",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "unite_travail",
+   "id": "",
+   "type": "number",
+   "label": "وحدات العمل المادة رقم 75",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "frais_office",
+   "id": "",
+   "type": "number",
+   "label": "مصاريف المكتب",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_type",
+   "id": "type_e",
+   "type": "radio",
+   "label": "نوع الدفع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_type",
+   "id": "type_c",
+   "type": "radio",
+   "label": "نوع الدفع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_cheque_n",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_cheque_date",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_cheque_bank",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "lafiche_search",
+   "type": "text",
+   "label": "بحث عن عقد (الطرف الأول أو الثاني):",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "depotacte_id",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "selected_lafiche_id",
+   "id": "selected_lafiche_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "ai-widget-input",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  }
+ ],
+ "clause_detail_url": "/elkatib?type_act=239&page=clause",
+ "clause_detail_fields": [
+  {
+   "name": "q",
+   "id": "",
+   "type": "search",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "act_group",
+   "id": "",
+   "type": "select-one",
+   "label": "",
+   "in_modal": "",
+   "options": [
+    "غير محدد",
+    "1 - قبول السفتجة أو القيمة التجاري التجا",
+    "2 - قبول الاستعمال أو التصريح به (بموجب ",
+    "2>1: إذا كان الاستعمال أو إعادة الاستعما",
+    "2>2: حالة العكس",
+    "3 - القبول المجرد (بموجب عقد منفرد)",
+    "4 - التخصيص للرهن الرسمي و الرهن الحيازي",
+    "4>1: الرهن الرسمي",
+    "4>2: الرهن الحيازي",
+    "4>3: الكفالة",
+    "5 - الإعلانات أو النشر",
+    "6 - قبول الأسبقية"
+   ]
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "صنف العقد :",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "type_act_id",
+   "id": "",
+   "type": "hidden",
+   "label": "صنف العقد :",
+   "in_modal": "",
+   "options": null
+  },
+  {
+   "name": "cheque_date",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "cheque_n",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "cheque_vaule",
+   "id": "cheque_vaule",
+   "type": "number",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "type_de_paument",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "ordre",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "myModal",
+   "options": null
+  },
+  {
+   "name": "cheque_date",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "cheque_n",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "cheque_vaule",
+   "id": "cheque_chahr_vaule",
+   "type": "number",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "ordre",
+   "id": "ordre",
+   "type": "text",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "type_de_paument",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ChahrAddCheque",
+   "options": null
+  },
+  {
+   "name": "modali_file",
+   "id": "modali_file",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "print_information",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "modal_act_value",
+   "type": "text",
+   "label": "المبلغ المصرح به",
+   "in_modal": "print_information",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "modal_total_hisab",
+   "type": "text",
+   "label": "المجموع",
+   "in_modal": "print_information",
+   "options": null
+  },
+  {
+   "name": "all_json_hisab",
+   "id": "quick_wasl",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "wasl_information",
+   "options": null
+  },
+  {
+   "name": "fv_total_wadi3a",
+   "id": "",
+   "type": "text",
+   "label": "قيمة الوديعة",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_client_name",
+   "id": "fv_client_name",
+   "type": "text",
+   "label": "إسم مُودع",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_motif",
+   "id": "",
+   "type": "text",
+   "label": "السبب",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_method",
+   "id": "",
+   "type": "radio",
+   "label": "طريقة الدفع",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "fv_method",
+   "id": "",
+   "type": "radio",
+   "label": "طريقة الدفع",
+   "in_modal": "print_ficheversment",
+   "options": null
+  },
+  {
+   "name": "type_act",
+   "id": "type_act",
+   "type": "select-one",
+   "label": "نوع العقد",
+   "in_modal": "new_draft",
+   "options": [
+    "",
+    "فسخ ايجار",
+    "candam",
+    "شطب رهن",
+    "شركة أسهم",
+    "شركة محاصة",
+    "شهادة انتقال الملكية",
+    "شهادة إيواء",
+    "شهادة عمل",
+    "شهادة توثيقية [لقاعدة تجارية]",
+    "شهادة توثيقية لعقار",
+    "شفعة"
+   ]
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_draft",
+   "options": null
+  },
+  {
+   "name": "delet_file_id",
+   "id": "modal_delet_file_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "Modal_delete_file",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "Modal_delete_file",
+   "options": null
+  },
+  {
+   "name": "frompage",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "Modal_delete_file",
+   "options": null
+  },
+  {
+   "name": "ClientChaqueFile",
+   "id": "ticket-attachment",
+   "type": "file",
+   "label": "الملف",
+   "in_modal": "ModalClientChaque",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ModalClientChaque",
+   "options": null
+  },
+  {
+   "name": "chaque_id",
+   "id": "ModalClientChaque_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "ModalClientChaque",
+   "options": null
+  },
+  {
+   "name": "wasaya_prenom",
+   "id": "modalwasaya_prenom",
+   "type": "text",
+   "label": "الاسم",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_nom",
+   "id": "modalwasaya_nom",
+   "type": "text",
+   "label": "اللقب",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_pere",
+   "id": "wasaya_pere",
+   "type": "text",
+   "label": "اسم الاب",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_datenaissnce",
+   "id": "wasaya_datenaissnce",
+   "type": "text",
+   "label": "تاريخ الميلاد",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "wasaya_contenu",
+   "id": "wasaya_contenu",
+   "type": "textarea",
+   "label": "ملخص الوصية",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "notaire_nom",
+   "id": "notaire_nom",
+   "type": "text",
+   "label": "إسم المُوثق",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "act_date",
+   "id": "act_date",
+   "type": "text",
+   "label": "تاريخ العقد",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "act_index",
+   "id": "act_index",
+   "type": "text",
+   "label": "فهرس العقد",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "notaire_tel",
+   "id": "notaire_tel",
+   "type": "text",
+   "label": "معلومات الاتصال",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "act_ref",
+   "id": "act_ref",
+   "type": "textarea",
+   "label": "مراجع التسجيل",
+   "in_modal": "ModalWasaya",
+   "options": null
+  },
+  {
+   "name": "asl_milkiya",
+   "id": "asl_milkiya",
+   "type": "textarea",
+   "label": "أصل الملكية",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "date_iktissab",
+   "id": "date_iktissab",
+   "type": "text",
+   "label": "بيانات الإكتساب والتسجيل",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "prix_iktissab",
+   "id": "prix_iktissab",
+   "type": "text",
+   "label": "بيانات الإكتساب والتسجيل",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "date_tasjil_origine",
+   "id": "date_tasjil_origine",
+   "type": "text",
+   "label": "بيانات الإكتساب والتسجيل",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "objet_transaction",
+   "id": "objet_transaction",
+   "type": "textarea",
+   "label": "موضوع المعاملة",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "adresse_exacte",
+   "id": "adresse_exacte",
+   "type": "textarea",
+   "label": "عنوان الملك المباع بالضبط",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "identite_vendeur",
+   "id": "identite_vendeur",
+   "type": "textarea",
+   "label": "هوية وصفة البائع وعنوانه",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "identite_acheteur",
+   "id": "identite_acheteur",
+   "type": "textarea",
+   "label": "هوية المشتري وعنوانه",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "prix_vente",
+   "id": "prix_vente",
+   "type": "text",
+   "label": "ثمن البيع والخمس (1/5)",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "khoms_value",
+   "id": "khoms_value",
+   "type": "text",
+   "label": "",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par1",
+   "id": "fiscal_par1",
+   "type": "textarea",
+   "label": "تعيين المبيع",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par2",
+   "id": "fiscal_par2",
+   "type": "textarea",
+   "label": "أصل الملكية وثمن الشراء",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par3",
+   "id": "fiscal_par3",
+   "type": "textarea",
+   "label": "بيانات البائع",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par4",
+   "id": "fiscal_par4",
+   "type": "textarea",
+   "label": "بيانات المشتري",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "fiscal_par5",
+   "id": "fiscal_par5",
+   "type": "textarea",
+   "label": "تكملة خلف الصفحة",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "modal_situation_fiscale_id",
+   "id": "modal_situation_fiscale_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "modal_situation_fiscale",
+   "options": null
+  },
+  {
+   "name": "depot_datetime",
+   "id": "depot_date_time",
+   "type": "text",
+   "label": "تاريخ ووقت الإيداع",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_priority",
+   "id": "ticket-priority",
+   "type": "select-one",
+   "label": "أولوية الملف",
+   "in_modal": "modal_new_depot",
+   "options": [
+    "منخفضة",
+    "متوسطة",
+    "عالية",
+    "عاجل",
+    "طارئ",
+    "حرج"
+   ]
+  },
+  {
+   "name": "depot_c1",
+   "id": "depot_c1",
+   "type": "text",
+   "label": "الطرف الأول",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_c2",
+   "id": "depot_c2",
+   "type": "text",
+   "label": "الطرف الثاني",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_value",
+   "id": "depot_value",
+   "type": "text",
+   "label": "القيمة المصرحة",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_note",
+   "id": "",
+   "type": "textarea",
+   "label": "ملاحظة",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_files[]",
+   "id": "multiselect99-all",
+   "type": "select-multiple",
+   "label": "الوثائق المودعة",
+   "in_modal": "modal_new_depot",
+   "options": []
+  },
+  {
+   "name": "depot_upload[]",
+   "id": "filesToUpload",
+   "type": "file",
+   "label": "تحديد الوثائق الممسوحة",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_date_signateur",
+   "id": "",
+   "type": "text",
+   "label": "تاريخ ووقت الامضاء المتوقع",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "depot_type_act_id",
+   "id": "depot_type_act_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "modal_new_depot",
+   "options": null
+  },
+  {
+   "name": "act_modele_name",
+   "id": "act_modele_name",
+   "type": "text",
+   "label": "إسم النموذج",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "act_modele_file",
+   "id": "filesToUpload2",
+   "type": "file",
+   "label": "ملف word (اختياري)",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "act_modele_type",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "from",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_act_modele",
+   "options": null
+  },
+  {
+   "name": "note-content",
+   "id": "textarea_model_update_act_clause",
+   "type": "textarea",
+   "label": "",
+   "in_modal": "update_act_clause",
+   "options": null
+  },
+  {
+   "name": "clause_id",
+   "id": "textarea_model_update_act_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "update_act_clause",
+   "options": null
+  },
+  {
+   "name": "c_1",
+   "id": "",
+   "type": "text",
+   "label": "الطرف الأول",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "c_1_adresse",
+   "id": "",
+   "type": "text",
+   "label": "عنوان سكن الطرف الأول",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "c_2",
+   "id": "",
+   "type": "text",
+   "label": "الطرف الثاني",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "c_2_adresse",
+   "id": "",
+   "type": "text",
+   "label": "عنوان سكن الطرف الثاني",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "acte_id",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "add_address",
+   "options": null
+  },
+  {
+   "name": "n_anne",
+   "id": "newWaslForm_nAnne",
+   "type": "text",
+   "label": "فهرس رقم",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "act_id",
+   "id": "newWaslForm_actId",
+   "type": "hidden",
+   "label": "فهرس رقم",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_date",
+   "id": "newWaslForm_paymentDate",
+   "type": "text",
+   "label": "تاريخ الدفع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "receipt_no",
+   "id": "",
+   "type": "text",
+   "label": "رقم الوصل",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "c",
+   "id": "",
+   "type": "text",
+   "label": "دافع حقوق العقد",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "adresse",
+   "id": "",
+   "type": "text",
+   "label": "العنوان",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "total",
+   "id": "",
+   "type": "number",
+   "label": "المجموع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "elasle",
+   "id": "",
+   "type": "number",
+   "label": "الأصل",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "noska",
+   "id": "",
+   "type": "number",
+   "label": "النسخ",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "at3ab",
+   "id": "",
+   "type": "number",
+   "label": "الأتعاب",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "tva",
+   "id": "",
+   "type": "number",
+   "label": "TVA",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "taba3",
+   "id": "",
+   "type": "number",
+   "label": "الطابع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "tasjil",
+   "id": "",
+   "type": "number",
+   "label": "التسجيل",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "chahr",
+   "id": "",
+   "type": "number",
+   "label": "الشهر",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "autre",
+   "id": "",
+   "type": "number",
+   "label": "خدمات أخرى",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "boal",
+   "id": "",
+   "type": "number",
+   "label": "النشر بـ ن .ر .إ. ق",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "consultation",
+   "id": "",
+   "type": "number",
+   "label": "الاستشارات القانونية",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "frais_dossier",
+   "id": "",
+   "type": "number",
+   "label": "الاطلاع على الملف",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "pub_general",
+   "id": "",
+   "type": "number",
+   "label": "الاعلانات النشر الإشهار",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "pub_journal",
+   "id": "",
+   "type": "number",
+   "label": "النشر بجريدة ملحية",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "unite_travail",
+   "id": "",
+   "type": "number",
+   "label": "وحدات العمل المادة رقم 75",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "frais_office",
+   "id": "",
+   "type": "number",
+   "label": "مصاريف المكتب",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_type",
+   "id": "type_e",
+   "type": "radio",
+   "label": "نوع الدفع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_type",
+   "id": "type_c",
+   "type": "radio",
+   "label": "نوع الدفع",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_cheque_n",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_cheque_date",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "payment_cheque_bank",
+   "id": "",
+   "type": "text",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "new_wasl",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "lafiche_search",
+   "type": "text",
+   "label": "بحث عن عقد (الطرف الأول أو الثاني):",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "action",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "depotacte_id",
+   "id": "",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "selected_lafiche_id",
+   "id": "selected_lafiche_id",
+   "type": "hidden",
+   "label": "",
+   "in_modal": "mergeReceptionModal",
+   "options": null
+  },
+  {
+   "name": "",
+   "id": "ai-widget-input",
+   "type": "text",
+   "label": "",
+   "in_modal": "",
+   "options": null
+  }
+ ],
+ "clause_detail_brackets_sample": []
+}

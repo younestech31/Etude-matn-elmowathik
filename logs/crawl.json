@@ -1,0 +1,331 @@
+{
+ "out": {
+  "menu": [
+   {
+    "t": "لوحة القيادة",
+    "h": "/?dashboard"
+   },
+   {
+    "t": "أدوات إضافية BETA",
+    "h": "elkatib"
+   },
+   {
+    "t": "تقنية OCR\n                                                  ",
+    "h": "/elkatib?page=ocr"
+   },
+   {
+    "t": "تسمية الانشطة الاقتصادية",
+    "h": "/knowledgebase?page=nae&quickboal=1"
+   },
+   {
+    "t": "محول الارقام والتواريخ",
+    "h": "/apps#"
+   },
+   {
+    "t": "حساب المواريث\n                                              ",
+    "h": "/elkatib?page=mirat"
+   },
+   {
+    "t": "سجل المعطيات جديد",
+    "h": "persons"
+   },
+   {
+    "t": "الأشخاص الطبيعيين",
+    "h": "/persons?page=person"
+   },
+   {
+    "t": "الأشخاص المعنويين",
+    "h": "/persons?page=person_moral"
+   },
+   {
+    "t": "القائمة السوداء",
+    "h": "/compliance"
+   },
+   {
+    "t": "العقارات",
+    "h": "/persons?page=buildings"
+   },
+   {
+    "t": "المركبات",
+    "h": "/persons?page=vehicles"
+   },
+   {
+    "t": "إستقبال، تحرير وفهرسة",
+    "h": "lafiche"
+   },
+   {
+    "t": "إستقبال / تحرير العقود",
+    "h": "/lafiche?page=depotacte"
+   },
+   {
+    "t": "الفهرس اليومي للعقود",
+    "h": "/lafiche"
+   },
+   {
+    "t": "الفهرس الرسمي",
+    "h": "/lafiche?page=official"
+   },
+   {
+    "t": "المحاسبة التوثيقية",
+    "h": "/hisab_2"
+   },
+   {
+    "t": "قبض مصاريف العقود\n                                          ",
+    "h": "/hisab_2?page=hisab_4"
+   },
+   {
+    "t": "سجل الايرادات والنفقات",
+    "h": "/hisab_2"
+   },
+   {
+    "t": "دفاتر الصندوق والمداخيل",
+    "h": "/hisab_2?page=caisse"
+   },
+   {
+    "t": "الاحصائيات الدورية",
+    "h": "/hisab_2?page=stats_trim"
+   },
+   {
+    "t": "تسجيل العقود",
+    "h": "regesdact_2"
+   },
+   {
+    "t": "حالات إيداع العقود",
+    "h": "regesdact_2"
+   },
+   {
+    "t": "مراجع تسجيل العقود",
+    "h": "regesdact_2?page=act"
+   },
+   {
+    "t": "الشهر العقاري",
+    "h": "chahr_2"
+   },
+   {
+    "t": "متابعة شهر العقود",
+    "h": "chahr_2"
+   },
+   {
+    "t": "متابعة المحافظات العقارية",
+    "h": "chahr_2?page=conservation"
+   },
+   {
+    "t": "حساب الزبائن",
+    "h": "/clients"
+   },
+   {
+    "t": "النظرة العامة لحساب الزبائن",
+    "h": "/clients?page=overview"
+   },
+   {
+    "t": "متابعة ودائع الزبائن",
+    "h": "/clients?page=depot"
+   },
+   {
+    "t": "متابعة صكوك الزبائن",
+    "h": "/clients?page=cheques"
+   },
+   {
+    "t": "متابعة الوضعية الجبائية",
+    "h": "/clients?page=fiscale"
+   },
+   {
+    "t": "الدفتر اليومي للزبائن",
+    "h": "/clients?page=journal"
+   },
+   {
+    "t": "الدفتر الكبير للزبائن",
+    "h": "/clients?page=comptes"
+   },
+   {
+    "t": "حساب المكتب",
+    "h": "/maktab"
+   },
+   {
+    "t": "النظرة العامة لحساب المكتب",
+    "h": "/maktab?page=overview"
+   },
+   {
+    "t": "متابعة صكوك المكتب",
+    "h": "/maktab?page=cheques"
+   },
+   {
+    "t": "متابعة تزويد المكتب",
+    "h": "/maktab?page=depot"
+   },
+   {
+    "t": "ملخص حساب المكتب",
+    "h": "/maktab?page=extrait"
+   },
+   {
+    "t": "الدفتر اليومي للمكتب",
+    "h": "/maktab?page=journal"
+   },
+   {
+    "t": "الدفتر الكبير للمكتب",
+    "h": "/maktab?page=comptes"
+   },
+   {
+    "t": "المحاسبة العامة",
+    "h": "/maktab"
+   },
+   {
+    "t": "التصريحات الجبائية\n                                         ",
+    "h": "/comptabilite?page=tax_system"
+   },
+   {
+    "t": "إدارة الموظفين",
+    "h": "/comptabilite?page=employe"
+   },
+   {
+    "t": "تسجيل الحضور بالبصمة\n                                       ",
+    "h": "/index?page=attendance"
+   },
+   {
+    "t": "متابعة فواتير الشراء",
+    "h": "/comptabilite?page=factures"
+   },
+   {
+    "t": "الأرشيف",
+    "h": "/archive"
+   },
+   {
+    "t": "الأرشيف الرقمي",
+    "h": "/archive"
+   },
+   {
+    "t": "المسح السريع",
+    "h": "/archive?page=quick"
+   },
+   {
+    "t": "حالة الأرشيف الرقمي",
+    "h": "/archive?page=etat"
+   },
+   {
+    "t": "قاعدة المعارف",
+    "h": "/knowledgebase"
+   },
+   {
+    "t": "نظرة عامة",
+    "h": "/knowledgebase"
+   },
+   {
+    "t": "منصة التكوين\n                                               ",
+    "h": "/academy"
+   },
+   {
+    "t": "وثائق العقود",
+    "h": "/knowledgebase?page=documents"
+   },
+   {
+    "t": "نماذج العقود\n                                               ",
+    "h": "/knowledgebase?page=modeles"
+   },
+   {
+    "t": "تسمية النشاطات الإقتصادية",
+    "h": "/knowledgebase?page=nae"
+   },
+   {
+    "t": "التقسيم الإداري الوطني",
+    "h": "/knowledgebase?page=decoupage"
+   },
+   {
+    "t": "جدول الموثقين الوطني",
+    "h": "/knowledgebase?page=notaires"
+   },
+   {
+    "t": "مرجع أسعار المعاملات العقارية\n                              ",
+    "h": "/knowledgebase?page=realestate_ref"
+   }
+  ],
+  "pages": {
+   "index.php": {
+    "title": "لوحة القيادة | نظام الموثق الجزائري",
+    "url": "https://app.localnotaire.com/index.php",
+    "sidebar_links": 59,
+    "shot": "shots/page-01.png"
+   },
+   "lafiche?page=depotacte": {
+    "title": "بطاقة العقود | نظام الموثق الجزائري",
+    "url": "https://app.localnotaire.com/lafiche?page=depotacte",
+    "sidebar_links": 59,
+    "shot": "shots/page-02.png"
+   },
+   "lafiche?page=type_actes": {
+    "title": "بطاقة العقود | نظام الموثق الجزائري",
+    "url": "https://app.localnotaire.com/lafiche?page=type_actes",
+    "sidebar_links": 59,
+    "shot": "shots/page-03.png"
+   },
+   "elkatib?page=templates": {
+    "title": "تحرير العقود | نظام الموثق الجزائري",
+    "url": "https://app.localnotaire.com/elkatib?page=templates",
+    "sidebar_links": 59,
+    "shot": "shots/page-04.png"
+   },
+   "elkatib?page=clause": {
+    "title": "تحرير العقود | نظام الموثق الجزائري",
+    "url": "https://app.localnotaire.com/elkatib?page=clause",
+    "sidebar_links": 59,
+    "shot": "shots/page-05.png"
+   }
+  }
+ },
+ "requests": [
+  {
+   "method": "GET",
+   "path": "/index.php",
+   "type": "document"
+  },
+  {
+   "method": "GET",
+   "path": "/ajax/mini-bar-chart.php?type=1",
+   "type": "xhr"
+  },
+  {
+   "method": "GET",
+   "path": "/ajax/mini-bar-chart.php?type=2",
+   "type": "xhr"
+  },
+  {
+   "method": "GET",
+   "path": "/ajax/mini-bar-chart.php?type=3",
+   "type": "xhr"
+  },
+  {
+   "method": "GET",
+   "path": "/ajax/all-stat-index.php",
+   "type": "xhr"
+  },
+  {
+   "method": "GET",
+   "path": "/ajax/server_health.php",
+   "type": "xhr"
+  },
+  {
+   "method": "GET",
+   "path": "/lafiche?page=depotacte",
+   "type": "document"
+  },
+  {
+   "method": "GET",
+   "path": "/lafiche?page=type_actes",
+   "type": "document"
+  },
+  {
+   "method": "GET",
+   "path": "/ajax/mini-bar-chart.php?type=5",
+   "type": "xhr"
+  },
+  {
+   "method": "GET",
+   "path": "/elkatib?page=templates",
+   "type": "document"
+  },
+  {
+   "method": "GET",
+   "path": "/elkatib?page=clause",
+   "type": "document"
+  }
+ ]
+}

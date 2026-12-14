@@ -1,0 +1,31 @@
+{
+ "record": "364",
+ "tag": "[AUDIT-TEST]",
+ "steps": [
+  {
+   "before": {
+    "incomplete": true,
+    "no_date": true,
+    "has_date_text": "موعد التوقيع لإلغاء الموعد، دع الخانة فارغة ثم انقر على زر \"حفظ الموعد \""
+   }
+  },
+  {
+   "field_count": 2,
+   "visible": true
+  },
+  {
+   "after_set": {
+    "incomplete": true,
+    "no_date": false,
+    "has_date_text": "موعد التوقيع لإلغاء الموعد، دع الخانة فارغة ثم انقر على زر \"حفظ الموعد \""
+   }
+  },
+  {
+   "after_clear": {
+    "incomplete": true,
+    "no_date": true,
+    "has_date_text": "موعد التوقيع لإلغاء الموعد، دع الخانة فارغة ثم انقر على زر \"حفظ الموعد \""
+   }
+  }
+ ]
+}

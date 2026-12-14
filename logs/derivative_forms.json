@@ -1,0 +1,474 @@
+{
+ "modal_situation_fiscale": [
+  {
+   "n": "asl_milkiya",
+   "t": "textarea",
+   "l": "أصل الملكية",
+   "opts": null
+  },
+  {
+   "n": "date_iktissab",
+   "t": "text",
+   "l": "بيانات الإكتساب والتسجيل",
+   "opts": null
+  },
+  {
+   "n": "prix_iktissab",
+   "t": "text",
+   "l": "بيانات الإكتساب والتسجيل",
+   "opts": null
+  },
+  {
+   "n": "date_tasjil_origine",
+   "t": "text",
+   "l": "بيانات الإكتساب والتسجيل",
+   "opts": null
+  },
+  {
+   "n": "objet_transaction",
+   "t": "textarea",
+   "l": "موضوع المعاملة",
+   "opts": null
+  },
+  {
+   "n": "adresse_exacte",
+   "t": "textarea",
+   "l": "عنوان الملك المباع بالضبط",
+   "opts": null
+  },
+  {
+   "n": "identite_vendeur",
+   "t": "textarea",
+   "l": "هوية وصفة البائع وعنوانه",
+   "opts": null
+  },
+  {
+   "n": "identite_acheteur",
+   "t": "textarea",
+   "l": "هوية المشتري وعنوانه",
+   "opts": null
+  },
+  {
+   "n": "prix_vente",
+   "t": "text",
+   "l": "ثمن البيع والخمس (1/5)",
+   "opts": null
+  },
+  {
+   "n": "khoms_value",
+   "t": "text",
+   "l": "ثمن البيع والخمس (1/5)",
+   "opts": null
+  },
+  {
+   "n": "fiscal_par1",
+   "t": "textarea",
+   "l": "تعيين المبيع",
+   "opts": null
+  },
+  {
+   "n": "fiscal_par2",
+   "t": "textarea",
+   "l": "أصل الملكية وثمن الشراء",
+   "opts": null
+  },
+  {
+   "n": "fiscal_par3",
+   "t": "textarea",
+   "l": "بيانات البائع",
+   "opts": null
+  },
+  {
+   "n": "fiscal_par4",
+   "t": "textarea",
+   "l": "بيانات المشتري",
+   "opts": null
+  },
+  {
+   "n": "fiscal_par5",
+   "t": "textarea",
+   "l": "تكملة خلف الصفحة",
+   "opts": null
+  }
+ ],
+ "print_information": [
+  {
+   "n": "modal_act_value",
+   "t": "text",
+   "l": "المبلغ المصرح به",
+   "opts": null
+  },
+  {
+   "n": "modal_total_hisab",
+   "t": "text",
+   "l": "المجموع",
+   "opts": null
+  }
+ ],
+ "print_ficheversment": [
+  {
+   "n": "fv_total_wadi3a",
+   "t": "text",
+   "l": "قيمة الوديعة",
+   "opts": null
+  },
+  {
+   "n": "fv_client_name",
+   "t": "text",
+   "l": "إسم مُودع",
+   "opts": null
+  },
+  {
+   "n": "fv_motif",
+   "t": "text",
+   "l": "السبب",
+   "opts": null
+  },
+  {
+   "n": "fv_method",
+   "t": "radio",
+   "l": "طريقة الدفع",
+   "opts": null
+  },
+  {
+   "n": "fv_method",
+   "t": "radio",
+   "l": "طريقة الدفع",
+   "opts": null
+  }
+ ],
+ "wasl_information": [],
+ "new_wasl": [
+  {
+   "n": "n_anne",
+   "t": "text",
+   "l": "فهرس رقم",
+   "opts": null
+  },
+  {
+   "n": "payment_date",
+   "t": "text",
+   "l": "تاريخ الدفع",
+   "opts": null
+  },
+  {
+   "n": "receipt_no",
+   "t": "text",
+   "l": "رقم الوصل",
+   "opts": null
+  },
+  {
+   "n": "c",
+   "t": "text",
+   "l": "دافع حقوق العقد",
+   "opts": null
+  },
+  {
+   "n": "adresse",
+   "t": "text",
+   "l": "العنوان",
+   "opts": null
+  },
+  {
+   "n": "total",
+   "t": "number",
+   "l": "المجموع",
+   "opts": null
+  },
+  {
+   "n": "elasle",
+   "t": "number",
+   "l": "الأصل",
+   "opts": null
+  },
+  {
+   "n": "noska",
+   "t": "number",
+   "l": "النسخ",
+   "opts": null
+  },
+  {
+   "n": "at3ab",
+   "t": "number",
+   "l": "الأتعاب",
+   "opts": null
+  },
+  {
+   "n": "tva",
+   "t": "number",
+   "l": "TVA",
+   "opts": null
+  },
+  {
+   "n": "taba3",
+   "t": "number",
+   "l": "الطابع",
+   "opts": null
+  },
+  {
+   "n": "tasjil",
+   "t": "number",
+   "l": "التسجيل",
+   "opts": null
+  },
+  {
+   "n": "chahr",
+   "t": "number",
+   "l": "الشهر",
+   "opts": null
+  },
+  {
+   "n": "autre",
+   "t": "number",
+   "l": "خدمات أخرى",
+   "opts": null
+  },
+  {
+   "n": "boal",
+   "t": "number",
+   "l": "النشر بـ ن .ر .إ. ق",
+   "opts": null
+  },
+  {
+   "n": "consultation",
+   "t": "number",
+   "l": "الاستشارات القانونية",
+   "opts": null
+  },
+  {
+   "n": "frais_dossier",
+   "t": "number",
+   "l": "الاطلاع على الملف",
+   "opts": null
+  },
+  {
+   "n": "pub_general",
+   "t": "number",
+   "l": "الاعلانات النشر الإشهار",
+   "opts": null
+  },
+  {
+   "n": "pub_journal",
+   "t": "number",
+   "l": "النشر بجريدة ملحية",
+   "opts": null
+  },
+  {
+   "n": "unite_travail",
+   "t": "number",
+   "l": "وحدات العمل المادة رقم 75",
+   "opts": null
+  },
+  {
+   "n": "frais_office",
+   "t": "number",
+   "l": "مصاريف المكتب",
+   "opts": null
+  },
+  {
+   "n": "payment_type",
+   "t": "radio",
+   "l": "نوع الدفع",
+   "opts": null
+  },
+  {
+   "n": "payment_type",
+   "t": "radio",
+   "l": "نوع الدفع",
+   "opts": null
+  },
+  {
+   "n": "payment_cheque_n",
+   "t": "text",
+   "l": "رقم الصك",
+   "opts": null
+  },
+  {
+   "n": "payment_cheque_date",
+   "t": "text",
+   "l": "تاريخ الصك",
+   "opts": null
+  },
+  {
+   "n": "payment_cheque_bank",
+   "t": "text",
+   "l": "البنك المصدر",
+   "opts": null
+  }
+ ],
+ "ModalWasaya": [
+  {
+   "n": "wasaya_prenom",
+   "t": "text",
+   "l": "الاسم",
+   "opts": null
+  },
+  {
+   "n": "wasaya_nom",
+   "t": "text",
+   "l": "اللقب",
+   "opts": null
+  },
+  {
+   "n": "wasaya_pere",
+   "t": "text",
+   "l": "اسم الاب",
+   "opts": null
+  },
+  {
+   "n": "wasaya_datenaissnce",
+   "t": "text",
+   "l": "تاريخ الميلاد",
+   "opts": null
+  },
+  {
+   "n": "wasaya_contenu",
+   "t": "textarea",
+   "l": "ملخص الوصية",
+   "opts": null
+  },
+  {
+   "n": "notaire_nom",
+   "t": "text",
+   "l": "إسم المُوثق",
+   "opts": null
+  },
+  {
+   "n": "act_date",
+   "t": "text",
+   "l": "تاريخ العقد",
+   "opts": null
+  },
+  {
+   "n": "act_index",
+   "t": "text",
+   "l": "فهرس العقد",
+   "opts": null
+  },
+  {
+   "n": "notaire_tel",
+   "t": "text",
+   "l": "معلومات الاتصال",
+   "opts": null
+  },
+  {
+   "n": "act_ref",
+   "t": "textarea",
+   "l": "مراجع التسجيل",
+   "opts": null
+  }
+ ],
+ "new_act_modele": [
+  {
+   "n": "act_modele_name",
+   "t": "text",
+   "l": "إسم النموذج",
+   "opts": null
+  },
+  {
+   "n": "act_modele_file",
+   "t": "file",
+   "l": "ملف word (اختياري)",
+   "opts": null
+  }
+ ],
+ "modal_new_depot": [
+  {
+   "n": "depot_datetime",
+   "t": "text",
+   "l": "تاريخ ووقت الإيداع",
+   "opts": null
+  },
+  {
+   "n": "depot_priority",
+   "t": "select-one",
+   "l": "أولوية الملف",
+   "opts": [
+    "منخفضة",
+    "متوسطة",
+    "عالية",
+    "عاجل",
+    "طارئ",
+    "حرج"
+   ]
+  },
+  {
+   "n": "depot_c1",
+   "t": "text",
+   "l": "الطرف الأول",
+   "opts": null
+  },
+  {
+   "n": "depot_c2",
+   "t": "text",
+   "l": "الطرف الثاني",
+   "opts": null
+  },
+  {
+   "n": "depot_value",
+   "t": "text",
+   "l": "القيمة المصرحة",
+   "opts": null
+  },
+  {
+   "n": "depot_note",
+   "t": "textarea",
+   "l": "ملاحظة",
+   "opts": null
+  },
+  {
+   "n": "depot_files[]",
+   "t": "select-multiple",
+   "l": "الوثائق المودعة",
+   "opts": []
+  },
+  {
+   "n": "depot_upload[]",
+   "t": "file",
+   "l": "تحديد الوثائق الممسوحة",
+   "opts": null
+  },
+  {
+   "n": "depot_date_signateur",
+   "t": "text",
+   "l": "تاريخ ووقت الامضاء المتوقع",
+   "opts": null
+  }
+ ],
+ "mergeReceptionModal": [
+  {
+   "n": "lafiche_search",
+   "t": "text",
+   "l": "بحث عن عقد (الطرف الأول أو الثاني):",
+   "opts": null
+  }
+ ],
+ "gen_files_archive": [],
+ "modal_situation_fisc": null,
+ "ChahrAddCheque": [
+  {
+   "n": "cheque_date",
+   "t": "text",
+   "l": "تاريخ الصك",
+   "opts": null
+  },
+  {
+   "n": "cheque_n",
+   "t": "text",
+   "l": "رقم الصك",
+   "opts": null
+  },
+  {
+   "n": "cheque_vaule",
+   "t": "number",
+   "l": "المبلغ",
+   "opts": null
+  },
+  {
+   "n": "ordre",
+   "t": "text",
+   "l": "لأمر",
+   "opts": null
+  }
+ ]
+}

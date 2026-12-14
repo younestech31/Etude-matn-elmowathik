@@ -1,0 +1,23 @@
+[
+ {
+  "before": {
+   "incomplete": true,
+   "state": "ملف ناقص",
+   "assignee_shown": false
+  }
+ },
+ {
+  "after_assign": {
+   "incomplete": true,
+   "state": "ملف ناقص",
+   "assignee_shown": false
+  }
+ },
+ {
+  "after_clear": {
+   "incomplete": true,
+   "state": "ملف ناقص",
+   "assignee_shown": false
+  }
+ }
+]
